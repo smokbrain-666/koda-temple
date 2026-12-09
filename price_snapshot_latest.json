@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-09T03:15:32",
-  "eth_usd": 1414.64,
+  "fetched_at": "2026-12-09T17:38:18",
+  "eth_usd": 1497.28,
   "otherdeed": {
     "collection": {
-      "floor_eth": 0.08417,
-      "volume_eth": 606423.154122176,
-      "num_owners": 13750,
+      "floor_eth": 0.08393,
+      "volume_eth": 606423.2373721759,
+      "num_owners": 13748,
       "listed": null
     },
     "raw_traits": {},
@@ -15,9 +15,9 @@
   },
   "expanded": {
     "collection": {
-      "floor_eth": 0.06648,
-      "volume_eth": 18825.11568364115,
-      "num_owners": 11902,
+      "floor_eth": 0.06639,
+      "volume_eth": 18799.37127256114,
+      "num_owners": 11899,
       "listed": null
     },
     "raw_traits": {},
