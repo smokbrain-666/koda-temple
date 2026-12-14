@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-13T15:33:11",
-  "eth_usd": 1481.3,
+  "fetched_at": "2026-12-14T06:04:52",
+  "eth_usd": 1482.15,
   "otherdeed": {
     "collection": {
-      "floor_eth": 0.0942,
-      "volume_eth": 606474.8247676214,
-      "num_owners": 13744,
+      "floor_eth": 0.09474,
+      "volume_eth": 606475.2737676214,
+      "num_owners": 13743,
       "listed": null
     },
     "raw_traits": {},
@@ -15,128 +15,13 @@
   },
   "expanded": {
     "collection": {
-      "floor_eth": 0.0685,
-      "volume_eth": 18810.29276256114,
-      "num_owners": 11896,
+      "floor_eth": 0.0676,
+      "volume_eth": 18813.66295256114,
+      "num_owners": 11898,
       "listed": null
     },
-    "raw_traits": {
-      "Plot": {
-        "56441": 0.075,
-        "90258": 0.075,
-        "60276": 0.075,
-        "66428": 0.075,
-        "71156": 0.078,
-        "52552": 0.078,
-        "49747": 0.078,
-        "31867": 0.078
-      },
-      "Category": {
-        "Spirit": 0.075,
-        "Harsh": 0.075,
-        "Volcanic": 0.075,
-        "Mineral": 0.078,
-        "Decay": 0.078
-      },
-      "Sediment": {
-        "Infinite Expanse": 0.075,
-        "Cosmic Dream": 0.075,
-        "Rainbow Atmos": 0.075
-      },
-      "Environment": {
-        "Steppes": 0.075,
-        "Glacia": 0.075,
-        "Wastes": 0.075,
-        "Molten": 0.075,
-        "Spires": 0.078,
-        "Splinter": 0.078,
-        "Thornwood": 0.078,
-        "Bog": 0.078
-      },
-      "Goliath Kills": {
-        "0": 0.075
-      },
-      "Obelisk Piece": {
-        "Koda Origins": 0.075,
-        "First Trip": 0.075
-      },
-      "Sediment Tier": {
-        "1": 0.075,
-        "2": 0.075
-      },
-      "Environment Tier": {
-        "3": 0.075,
-        "1": 0.075
-      },
-      "Southern Resource": {
-        "Nether": 0.075,
-        "Brimstone": 0.075,
-        "Bonestone": 0.078
-      },
-      "Southern Resource Tier": {
-        "3": 0.075,
-        "1": 0.075,
-        "2": 0.078
-      },
-      "Western Resource": {
-        "Luster": 0.075,
-        "Kinsoul": 0.075,
-        "Oblivion": 0.078,
-        "Whisper": 0.078
-      },
-      "Western Resource Tier": {
-        "2": 0.075
-      },
-      "Eastern Resource": {
-        "Kinsoul": 0.078
-      },
-      "Northern Resource": {
-        "Whisper": 0.078
-      },
-      "Eastern Resource Tier": {
-        "1": 0.078
-      },
-      "Northern Resource Tier": {
-        "1": 0.078
-      }
-    },
-    "resource_floors": {
-      "Southern": {
-        "Nether": {
-          "3": 0.075
-        },
-        "Brimstone": {
-          "1": 0.075
-        },
-        "Bonestone": {
-          "2": 0.078
-        }
-      },
-      "Western": {
-        "Luster": {
-          "2": 0.075
-        },
-        "Kinsoul": {
-          "2": 0.075
-        },
-        "Oblivion": {
-          "2": 0.078
-        },
-        "Whisper": {
-          "2": 0.078
-        }
-      },
-      "Northern": {
-        "Whisper": {
-          "1": 0.078
-        }
-      },
-      "Eastern": {
-        "Kinsoul": {
-          "1": 0.078
-        }
-      }
-    },
+    "raw_traits": {},
+    "resource_floors": {},
     "sales_traits": {},
     "resource_sales": {}
   }
